@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="99 529 606 485" width="606" height="485" role="img" aria-labelledby="title desc">
+  <!-- Design concept only. Not an official mark. -->
+  <title id="title">Variant 11 · Waterfront Twin, Red Bird by the water</title>
+  <desc id="desc">From left to right: a hillside, two towers, the Red Bird Sundial on a stepped base at the water's edge, and a cable-stayed footbridge. A striped digital reflection sits below the waterline.</desc>
+  <defs>
+    <g id="red-bird-sundial"><path d="M6 1C19 8 26 23 25.2 40C25 53 20.3 62.8 19 72.8C24 67.4 30 59.6 36.4 54.7C32.7 65.1 30.2 74.3 35.6 83.4C43.9 79.4 49.9 72.3 55.7 66.3C54.5 75 51.5 82.5 48.1 86.5C56.3 88.5 68.2 82.8 76.8 76C68.4 88.4 58.2 96.4 44.5 98.7C29.3 101 16.9 98.4 9.6 89.5C1.8 79.7 1.9 66.5 6.6 52.1C10.5 40.2 15.1 29.2 13.4 18.7C12.5 11.4 10.1 5.8 6 1Z"/><path d="M21.9 48.4L77.4 75.1L75.5 78.2L20.7 52.1Z"/></g>
+    <path id="hillside" d="M180.2 772.3V718C198 718 218 742 229 772.3Z" fill-rule="evenodd"/>
+    <path id="house" d="M229.7 750.6L245.3 735L261.2 750.6H258V772.4H232.8V750.6Z M241.5 772.4V758.6H249.3V772.4Z" fill-rule="evenodd"/>
+    <path id="tower" d="M262.8 674.9H285.5V772.5H262.8Z" fill-rule="evenodd"/>
+    <path id="aerial" d="M272.2 675.2V660H275.7V675.2Z" fill-rule="evenodd"/>
+    <path id="beacon" d="M279.1 657.9A5.05 5.05 0 1 1 269 657.9A5.05 5.05 0 1 1 279.1 657.9Z" fill-rule="evenodd"/>
+    <path id="middle" d="M289.5 695.9H309.5V772.5H289.5Z" fill-rule="evenodd"/>
+    <path id="smallframe" d="M313.3 714.9H331.9V772.5H313.3Z M317.2 718.8V726.5H328V718.8Z M317.2 730.4V740.4H328V730.4Z" fill-rule="evenodd"/>
+    <path id="annex" d="M313.3 740.4H331.9V772.5H313.3Z" fill-rule="evenodd"/>
+    <clipPath id="counter"><path d="M180.3 642.5H282.5C350.7 642.5 403.4 699.1 403.4 774.9C403.4 839.8 355.3 888.9 285.3 888.9H180.3Z"/></clipPath>
+    <mask id="reflection-bands" maskUnits="userSpaceOnUse" x="179" y="778.8" width="226" height="114">
+        <rect x="179" y="779.8" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="788" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="796.3" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="804.6" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="812.8" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="821.1" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="829.4" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="837.6" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="845.9" width="226" height="5.25" fill="#FFFFFF"/>
+        <rect x="179" y="854.8" width="226" height="5.8" fill="#FFFFFF"/>
+        <rect x="179" y="865.9" width="226" height="5.8" fill="#FFFFFF"/>
+        <rect x="179" y="875.2" width="226" height="5.5" fill="#FFFFFF"/>
+        <rect x="179" y="884.6" width="226" height="5.25" fill="#FFFFFF"/>
+    </mask>
+  </defs>
+  <rect x="99" y="529" width="606" height="485" fill="#FFFFFF"/>
+  <g clip-path="url(#counter)">
+    <g id="skyline">
+      <use href="#hillside" xlink:href="#hillside" fill="#00B08D"/>
+      <path id="sundial-base" d="M285 772.3V768.7H289.1V764.3H321.9V768.7H326V772.3Z" fill="#003366"/>
+      <use href="#red-bird-sundial" xlink:href="#red-bird-sundial" fill="#ED1B2F" transform="translate(284.12 711.00) scale(0.54)"/>
+      <g transform="translate(-29 0)">
+      <use href="#tower" xlink:href="#tower" fill="#003366"/>
+      <use href="#aerial" xlink:href="#aerial" fill="#003366"/>
+      <use href="#beacon" xlink:href="#beacon" fill="#00B08D"/>
+      <use href="#middle" xlink:href="#middle" fill="#0074BC"/>
+      <path fill="#FFFFFF" d="M271.3 684.55h5.65v6.7h-5.65Z M271.3 698.50h5.65v6.7h-5.65Z M271.3 712.45h5.65v6.7h-5.65Z M271.3 726.40h5.65v6.7h-5.65Z M271.3 740.35h5.65v6.7h-5.65Z M271.3 754.30h5.65v6.7h-5.65Z M296.35 706.20h5.75v6.9h-5.75Z M296.35 720.11h5.75v6.9h-5.75Z M296.35 734.02h5.75v6.9h-5.75Z M296.35 747.93h5.75v6.9h-5.75Z"/>
+      </g>
+      <path d="M332.2 755.7L378.8 718.6L344.5 755.7 M355.7 755.7L378.8 718.6L367.2 755.7 M378.8 718.6L392.4 755.7 M378.8 718.6L402.8 755.7 M378.8 718.6L404.1 744.6 M378.8 718.6L401.7 735.8" fill="none" stroke="#003366" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="331.6" y="754.7" width="72.5" height="3.9" fill="#003366"/>
+    <path fill="#00B08D" d="M376.2 772.5L377.3 714.7H380.5L381.5 772.5Z"/>
+    </g>
+    <g id="survey-points">
+      <path d="M180.7 819.9H255.2" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="255.2" cy="819.9" r="2.55" fill="#0074BC"/>
+      <path d="M271 819.9H347.1" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="347.1" cy="819.9" r="2.55" fill="#0074BC"/>
+      <path d="M180.7 830.9H355.7" fill="none" stroke="#CC9900" stroke-width="1.55"/><circle cx="355.7" cy="830.9" r="2.55" fill="#CC9900"/>
+      <path d="M180.7 840.2H232.1" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="232.1" cy="840.2" r="2.55" fill="#0074BC"/>
+      <path d="M180.7 849.6H361" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="361" cy="849.6" r="2.55" fill="#0074BC"/>
+      <path d="M180.7 858.7H245.3" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="245.3" cy="858.7" r="2.55" fill="#0074BC"/>
+      <path d="M180.7 867.9H339.4" fill="none" stroke="#CC9900" stroke-width="1.55"/><circle cx="339.4" cy="867.9" r="2.55" fill="#CC9900"/>
+      <path d="M180.7 877.9H241.2" fill="none" stroke="#0074BC" stroke-width="1.55"/><circle cx="241.2" cy="877.9" r="2.55" fill="#0074BC"/>
+    </g>
+    <g id="digital-reflection" mask="url(#reflection-bands)">
+      <g transform="translate(0 1546) scale(1 -1)">
+          <use href="#hillside" xlink:href="#hillside" fill="#0074BC"/>
+          <path d="M285 772.3V768.7H289.1V764.3H321.9V768.7H326V772.3Z" fill="#0074BC"/>
+          <use href="#red-bird-sundial" xlink:href="#red-bird-sundial" fill="#0074BC" transform="translate(284.12 711.00) scale(0.54)"/>
+          <g transform="translate(-29 0)">
+          <use href="#tower" xlink:href="#tower" fill="#0074BC"/>
+          <use href="#aerial" xlink:href="#aerial" fill="#0074BC"/>
+          <use href="#beacon" xlink:href="#beacon" fill="#0074BC"/>
+          <use href="#middle" xlink:href="#middle" fill="#0074BC"/>
+          <path fill="#FFFFFF" d="M271.3 699.5H277V694H271.3Z M271.3 687.3H277V684H271.3Z M271.3 714.8H277V711H271.3Z M296.4 725.6H302V720.2H296.4Z M296.4 709.5H302V704.4H296.4Z"/>
+          </g>
+          <path fill="#0074BC" d="M376.2 772.5L377.3 714.7H380.5L381.5 772.5Z"/>
+      </g>
+    </g>
+    <g id="reflected-bridge" transform="translate(0 1546) scale(1 -1)">
+      <path d="M332.2 755.7L378.8 718.6L344.5 755.7 M355.7 755.7L378.8 718.6L367.2 755.7 M378.8 718.6L392.4 755.7 M378.8 718.6L402.8 755.7" fill="none" stroke="#CC9900" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="331.6" y="754.7" width="72.5" height="3.4" fill="#00B08D"/>
+    </g>
+    <path fill="#003366" d="M180 771.8H404.3V776.7H180Z"/>
+  </g>
+  <g id="letter-d">
+    <path fill="#003366" d="M114.7 590.8H279.7C379.8 590.8 460 669.6 460 775.1H403.4C403.4 700.2 350.7 642.5 282.5 642.5H180.3V775.1H114.7V750.2H138.3V734.1H114.7V699.4H155.2V683.3H114.7V648.7H138.5V632.7H114.7Z"/>
+    <path fill="#CC9900" d="M114.7 775.1H180.3V888.9H285.3C355.3 888.9 403.4 839.8 403.4 775.1H460C460 871.7 386 944.3 284.7 944.3H114.7V902H138.5V886.2H114.7V851.1H155.2V835.2H114.7V801.2H138.3V785H114.7Z"/>
+  </g>
+  <g id="crane-t">
+    <path fill="#003366" d="M430.2 590.8H671.5V643.1H588.2V775.1H553.8V826.7H519.1V643.1H430.2Z"/>
+    <path fill="#CC9900" d="M553.8 775.1H588.2V944.3H519.1V826.7H553.8Z"/>
+    <path d="M525.4 657L549.9 681.8L524.2 708.1L550.1 734.6L524.2 761.2L550.1 787.4L524.2 813.4L550.1 839.6L524.2 865.7L550.1 891.7L525 917.8" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="miter"/>
+    <path d="M478.7 566.4L554.4 546.4L661.4 590.1" fill="none" stroke="#003366" stroke-width="5.7" stroke-linejoin="round"/>
+    <path fill="#003366" d="M531.4 591L554.4 546.4L575.4 591Z"/>
+    <rect x="435.7" y="563.8" width="43.4" height="27.2" fill="#FAA61A"/>
+    <g id="hoist" transform="translate(642.3 642.8) scale(1.95465) translate(-332 -46)">
+      <path fill="#003366" d="M324 46H340V51H333.5V77H330.5V51H324Z"/>
+      <path d="M332 84V87C332 90.2 327.4 90.6 327.4 95.2A5.8 5.8 0 0 0 338.9 96" fill="none" stroke="#003366" stroke-width="3.5" stroke-linecap="round"/>
+      <path fill="#FAA61A" d="M326 75H338L335.4 84.5H328.6Z"/>
+    </g>
+  </g>
+  <g id="baseline">
+    <path fill="#00B08D" d="M114.7 951.9L377.8 997.7H114.7Z"/>
+    <path d="M475.2 984.3C492 971.6 506 971.4 522 981.1C539.8 992.8 553.8 996.6 574.4 984.7C593.2 972.1 610.2 970.2 629 982.4C647 994.5 662.2 995.6 684.4 982.3" fill="none" stroke="#0074BC" stroke-width="11.2" stroke-linecap="round"/>
+  </g>
+</svg>
